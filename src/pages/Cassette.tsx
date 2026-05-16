@@ -893,15 +893,6 @@ const MemoryGame: FC = () => {
           <MiniPlayer matched={matched} onRestart={handleRestart} playing={musicPlaying} onToggle={toggleMusic} />
           <ScorePanel attempts={attempts} matched={matched} time={seconds} />
 
-          {/* Dica de fotos */}
-          <div style={{ width: '100%', maxWidth: 600, padding: '0 16px 8px', flexShrink: 0 }}>
-            <div style={{ background: `${C.pink}0a`, border: `1px dashed ${C.pink}30`, borderRadius: 8, padding: '6px 14px', fontSize: 11, color: C.mutedFaint, textAlign: 'center', lineHeight: 1.7, fontFamily: 'Raleway,sans-serif' }}>
-              <strong style={{ color: `${C.pinkL}77` }}>🌹 Suas fotos:</strong>{' '}
-              edite <code style={{ color: `${C.gold}88` }}>PHOTO_URLS</code> e a{' '}
-              <code style={{ color: `${C.gold}88` }}>LETTER_LINES</code> no topo do arquivo
-            </div>
-          </div>
-
           {/* Tabuleiro 4×4 */}
           <div style={{ flex: 1, display: 'flex', alignItems: 'flex-start', justifyContent: 'center', padding: '0 14px', width: '100%', maxWidth: 600 }}>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 10, width: '100%' }}>
